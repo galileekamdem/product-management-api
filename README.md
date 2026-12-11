@@ -1,4 +1,5 @@
 # Product Management REST API
+[![Live API Demo](https://img.shields.io/badge/Live_API-Demo-success?style=for-the-badge)](https://product-management-api-69fg.onrender.com/docs)
 
 A local REST API for managing products, built with Python, FastAPI, SQLAlchemy and SQLite.
 
